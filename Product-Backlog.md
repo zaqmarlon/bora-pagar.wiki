@@ -1,5 +1,3 @@
-[listarDisciplinas]:  
-
 | Issue | Nome | Ator | Prioridade | Sprint | Previsão | Conclusão |
 |:---:|---|---|:---:|:---:|:---:|:---:|
 | [#9](https://github.com/isaacmsl/bora-pagar/issues/9) | [Listar disciplinas](Listar-disciplinas) | Usuário logado | Alta | 1 | 03/01/24 | |
