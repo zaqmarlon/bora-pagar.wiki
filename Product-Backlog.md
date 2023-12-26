@@ -1,7 +1,7 @@
 | Issue | Nome | Ator | Prioridade | Sprint | Previsão | Conclusão |
 |:---:|---|---|:---:|:---:|:---:|:---:|
 | | Listar disciplinas | Usuário logado | Alta | 1 | 03/01/24 | |
-| | Perfil do usuário | Usuário logado | Média | 1 | 03/01/24 | |
+| | Manter perfil do usuário | Usuário logado | Média | 1 | 03/01/24 | |
 | | Manter conexão entre pessoas | Usuário logado | Alta | 1 | 03/01/24 | |
 | | Ordenar disciplinas por amigos | Usuário logado | Média | 1 | 03/01/24 | |
 | | Buscar pessoas | Usuário logado | Alta | 2 | 09/01/24| |
