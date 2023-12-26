@@ -25,6 +25,7 @@ Usuário apto para acessar a aplicação.
 1. Sistema solicita:
    1. Nickname;
    1. Curso;
+   1. Tipo de perfil (privado ou público);
    1. Aceitação dos termos de responsabilidade/compromisso e política de privacidade;
 1. Usuário preenche todos os campos para o cadastro
 1. Usuário envia a requisição de cadastro para o sistema
