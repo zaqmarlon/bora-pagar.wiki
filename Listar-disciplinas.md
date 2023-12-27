@@ -4,7 +4,7 @@ Permitir visualizar as disciplinas disponíveis na UFRN.
 
 ### **Atores**
 
-Usuário deslogado.
+Usuário logado.
 
 ### **Prioridade:** Alta.
 
