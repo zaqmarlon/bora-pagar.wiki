@@ -10,3 +10,4 @@
 | [#33](https://github.com/isaacmsl/bora-pagar/issues/33) | Visualizar quantidade de interessados na disciplina | Todos | Baixa | 2 | 09/01/24 | |  
 | [#30](https://github.com/isaacmsl/bora-pagar/issues/30) | :heavy_check_mark: Foto de perfil pelo email | Usuário logado | Baixa | 2 | 09/01/24 | |
 | [#34](https://github.com/isaacmsl/bora-pagar/issues/34) | Divulgar desenvolvedores | Todos | Baixa | 2 | 09/01/24 | |
+| ? | Usuário se interessa por disciplina | Usuário logado | Alta | 2 | 09/01/24 | |
